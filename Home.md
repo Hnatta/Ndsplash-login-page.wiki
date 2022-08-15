@@ -10,4 +10,4 @@ Akses ke
 
 redirect
 
-![image](https://user-images.githubusercontent.com/66830227/184654631-713b91fa-49fc-4acd-a605-64b372b49828.png)
+![image](https://user-images.githubusercontent.com/66830227/184669469-79fb1c70-f21b-40f9-aaa6-09bafeaa04ba.png)
